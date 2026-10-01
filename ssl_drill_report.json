@@ -1,26 +1,26 @@
 {
-  "drill_date": "2026-09-01T08:22:41Z",
+  "drill_date": "2026-10-01T09:51:02Z",
   "target": "localhost:443",
   "dry_run": false,
   "status": "passed",
-  "rotation_duration_ms": 39,
+  "rotation_duration_ms": 33,
   "load_probe": {
     "duration_seconds": 60,
     "requests_per_second": 10,
-    "total_requests": 518,
+    "total_requests": 527,
     "failed_requests": 0,
     "zero_downtime_confirmed": true
   },
   "certificate": {
     "before": {
       "cn": "staging-old.stellar-save.local,O=StellarSave,C=US",
-      "expires": "Sep  2 08:21:37 2026 GMT",
-      "sha256_fingerprint": "B3:9C:C6:F4:8F:8D:50:2C:8C:11:5E:E2:13:CC:77:9E:13:29:BD:D5:25:2C:78:B8:75:33:83:84:C3:FD:0A:90"
+      "expires": "Oct  2 09:49:59 2026 GMT",
+      "sha256_fingerprint": "7A:84:DF:A6:CC:61:D3:A7:DA:5A:A7:7E:85:E4:AD:83:E2:DB:8D:43:1E:CF:E5:B6:03:BD:B8:80:98:62:04:46"
     },
     "after": {
       "cn": "staging-new.stellar-save.local,O=StellarSave,C=US",
-      "expires": "Nov 30 08:21:38 2026 GMT",
-      "sha256_fingerprint": "CE:A2:4D:8F:F6:96:3C:85:F7:30:7F:CC:97:2A:A9:0A:48:BE:2D:81:D2:A4:CE:00:50:A1:0A:54:5E:17:54:79"
+      "expires": "Dec 30 09:49:59 2026 GMT",
+      "sha256_fingerprint": "77:5F:BE:2F:71:65:CD:4D:62:F1:9F:62:90:6E:E8:F8:BB:F2:0D:9C:5E:B6:4D:3E:54:46:77:6A:EF:0E:94:05"
     },
     "cert_changed": true
   },
